@@ -1,0 +1,24 @@
+.head{
+    padding: 20px 0;
+    .container{
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+        align-items: center;
+        .logo{
+           width: 276px;
+        }
+        .tap{
+            .menu{
+                display: flex;
+                li{
+                    margin-right:25px ;
+                    .menu--list:hover{
+                        color: rgb(200,200,200,0.8);
+                    }
+                }
+                
+            }
+        }
+    }
+}

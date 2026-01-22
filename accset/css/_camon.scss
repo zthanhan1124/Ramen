@@ -1,0 +1,22 @@
+body{
+    box-sizing: border-box;
+    margin: 0 auto;
+    line-height: 1.3333;
+}
+.container{
+    width: 1500px;
+    margin: 0 auto;
+   
+}
+img{
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}

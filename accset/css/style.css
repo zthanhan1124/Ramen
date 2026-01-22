@@ -1,0 +1,318 @@
+body {
+  box-sizing: border-box;
+  margin: 0 auto;
+  line-height: 1.3333;
+}
+
+.container {
+  width: 1500px;
+  margin: 0 auto;
+}
+
+img {
+  display: block;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+.head {
+  padding: 20px 0;
+}
+.head .container {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+}
+.head .container .logo {
+  width: 276px;
+}
+.head .container .tap .menu {
+  display: flex;
+}
+.head .container .tap .menu li {
+  margin-right: 25px;
+}
+.head .container .tap .menu li .menu--list:hover {
+  color: rgba(200, 200, 200, 0.8);
+}
+
+.lesson1 {
+  padding: 50px 0;
+  display: flex;
+  width: 1500px;
+  justify-content: center;
+  margin: 0 auto;
+  gap: 50px;
+}
+
+.lesson2 {
+  padding: 50px;
+}
+.lesson2 .container .top {
+  color: #3d0606;
+  display: flex;
+  padding-bottom: 40px;
+  position: relative;
+  align-items: baseline;
+}
+.lesson2 .container .top__text {
+  margin: 0 10px;
+  font-size: 24px;
+}
+.lesson2 .container .top .start {
+  font-size: 20px;
+}
+.lesson2 .container .top ::after {
+  position: absolute;
+  content: "";
+  border: 2px dashed #000;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin-bottom: 20px;
+}
+.lesson2 .container .bottom {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-bottom: 50px;
+}
+.lesson2 .container .bottom .slick-slide {
+  margin: 0 10px;
+}
+.lesson2 .container .bottom .slick-arrow {
+  border: none;
+  transition: all 0.2s linear;
+}
+.lesson2 .container .bottom .slick-arrow:hover {
+  color: #fff;
+  background-color: aqua;
+}
+.lesson2 .container .bottom .slick-prev {
+  left: 0;
+}
+.lesson2 .container .bottom .slick-next {
+  right: 0;
+}
+.lesson2 .container .bottom .slick-dots {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 0);
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0 20px;
+}
+.lesson2 .container .bottom .slick-dots button {
+  font-size: 0;
+  width: 15px;
+  height: 15px;
+  border-radius: 100rem;
+  background-color: #eee;
+  border: none;
+  outline: none;
+  transition: all 0.2 ease;
+}
+.lesson2 .container .bottom .slick-dots .slick-active button {
+  background-color: #2cccff;
+}
+
+.lesson3 .container {
+  display: flex;
+  gap: 75px;
+  cursor: pointer;
+}
+.lesson3 .container .left {
+  width: 65%;
+}
+.lesson3 .container .left .box {
+  padding: 30px 0;
+}
+.lesson3 .container .left .box__top {
+  display: flex;
+  text-align: center;
+  align-items: baseline;
+  color: #3d0606;
+  position: relative;
+  padding-bottom: 20px;
+}
+.lesson3 .container .left .box__top .box--title {
+  font-size: 24px;
+  margin: 0 10px;
+}
+.lesson3 .container .left .box__top ::after {
+  position: absolute;
+  content: " ";
+  border: 2px dashed #3d0606;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin-top: 20px;
+}
+.lesson3 .container .left .box__bottom {
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+}
+.lesson3 .container .left .box__bottom .post {
+  width: 30%;
+}
+.lesson3 .container .left .box__bottom .post .content {
+  padding: 10px;
+}
+.lesson3 .container .left .box__bottom .post .content__text {
+  font-size: 10px;
+  color: #666;
+  margin-top: 5px;
+}
+.lesson3 .container .left .box__button {
+  text-align: center;
+}
+.lesson3 .container .left .box__button .btn {
+  background-color: #000;
+  margin: 30px 0;
+  color: #fff;
+  text-align: center;
+  align-items: center;
+  padding: 10px 20px;
+  display: inline-block;
+}
+.lesson3 .container .left .box__button .btn:hover {
+  background-color: #fff;
+  color: #000;
+  transition: all ease 0.3s;
+}
+.lesson3 .container .left .box__bottom--title {
+  padding: 30px 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #444;
+}
+.lesson3 .container .left .box__bottom--title .bottom__left {
+  width: 340px;
+  align-items: center;
+}
+.lesson3 .container .left .box__bottom--title .bottom__left .bottom__left--image {
+  display: flex;
+  justify-content: center;
+}
+.lesson3 .container .left .box__bottom--title .bottom__left img {
+  width: 230px;
+}
+.lesson3 .container .left .box__bottom--title .bottom__right {
+  width: 340px;
+}
+.lesson3 .container .left .box__bottom--title .bottom__left--title {
+  font-size: 17px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+.lesson3 .container .left .box .box__bottom--conent {
+  margin: 30px 0;
+}
+.lesson3 .container .left .box .box__bottom--conent .box__bottom--text {
+  display: flex;
+  padding-bottom: 40px;
+  position: relative;
+}
+.lesson3 .container .left .box .box__bottom--conent .box__bottom--text .text--title {
+  margin: 0 30px;
+}
+.lesson3 .container .left .box .box__bottom--conent .box__bottom--text ::after {
+  position: absolute;
+  content: "";
+  border: 1px solid #aba8a8;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin-bottom: 20px;
+}
+.lesson3 .container .right {
+  width: 30%;
+}
+.lesson3 .container .right .image {
+  margin-bottom: 50px;
+}
+.lesson3 .container .right .ninki {
+  margin: 30px 0;
+}
+.lesson3 .container .right .ninki .ninki__title {
+  background-color: red;
+  color: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.lesson3 .container .right .ninki__menu .menu--tap {
+  padding-bottom: 20px;
+  display: flex;
+  position: relative;
+}
+.lesson3 .container .right .ninki__menu .menu--tap img {
+  height: auto;
+  width: auto;
+}
+.lesson3 .container .right .ninki__menu .menu--tap ::after {
+  position: absolute;
+  content: " ";
+  border: 1px solid #666666;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  margin-bottom: 10px;
+}
+.lesson3 .container .right .ninki__menu .menu--tap__text {
+  margin-left: 10px;
+  color: #666666;
+}
+.lesson3 .container .right .time__title {
+  background-color: red;
+  color: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  position: relative;
+}
+.lesson3 .container .right .time__title ::after {
+  content: " ";
+  position: absolute;
+  border: 1px solid #000;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 20px;
+}
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+}
+.footer .container .company .company__menu {
+  display: flex;
+}
+.footer .container .company .company__menu a {
+  color: #fff;
+}
+.footer .container .company .company__menu li {
+  margin-left: 20px;
+}/*# sourceMappingURL=style.css.map */

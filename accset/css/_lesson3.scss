@@ -1,0 +1,180 @@
+.lesson3{
+    .container{
+        display: flex;
+        gap: 75px;
+        cursor: pointer;
+        .left{
+            width: 65%;
+            .box{
+                padding: 30px 0;
+                &__top{
+                    display: flex;
+                    text-align: center;
+                    align-items: baseline;
+                    color: #3d0606;
+                    position: relative;
+                    padding-bottom: 20px;
+                    .box--title{
+                        font-size: 24px;
+                        margin: 0 10px;
+                    }
+                    ::after{
+                        position: absolute;
+                        content: " ";
+                        border: 2px dashed #3d0606 ;
+                        bottom: 0;
+                        left: 0;
+                        width: 100%;
+                        margin-top: 20px;
+                    }
+                }
+                &__bottom{
+                    padding-top: 20px;
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 48px;
+                    .post{
+                        width: 30%;
+                        .content{                           
+                            padding: 10px;
+                            &__text{
+                                font-size: 10px;
+                                color: #666;
+                                margin-top: 5px;
+                            }
+                        }
+                    }
+
+                }
+                &__button{
+                    text-align: center;
+                    .btn{
+                        background-color: #000;
+                        margin: 30px 0;
+                        color: #fff;
+                        text-align: center;
+                        align-items: center;
+                        padding: 10px 20px;
+                        display: inline-block
+                    } 
+                    .btn:hover{
+                        background-color: #fff;
+                        color: #000;
+                        transition: all ease 0.3s;
+                    }           
+                }  
+                &__bottom--title{
+                    padding: 30px 50px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    color: #444;
+                    .bottom__left{
+                        width: 340px;
+                        align-items: center;
+                        .bottom__left--image{
+                            display: flex;
+                            justify-content: center;
+                        }
+                        img{
+                            width: 230px;
+                        }
+                    }
+                    .bottom__right{
+                        width: 340px;
+
+                    }
+                    .bottom__left--title{
+                        font-size: 17px;
+                        text-align: center;
+                        padding-bottom:20px ;
+                    }
+                }
+                 .box__bottom--conent{
+                    margin: 30px 0;
+                    .box__bottom--text{
+                        display: flex;
+                        padding-bottom:40px ;
+                        position: relative;
+                        .text--title{
+                            margin: 0 30px;
+                        }
+                        ::after{
+                            position: absolute;
+                            content: "";
+                            border: 1px solid #aba8a8;
+                            bottom: 0;
+                            left: 0;
+                            width: 100%;
+                            margin-bottom:20px ;
+                        }
+                    }
+                 }      
+            }
+        }
+        .right{
+            width: 30%;
+            .image{
+                margin-bottom: 50px;
+            }
+            .ninki{
+                margin: 30px 0;
+                .ninki__title{
+                    // position: relative;
+                    background-color: red;
+                    color: #fff;
+                    padding: 15px;
+                    margin-bottom: 20px;
+                    font-size: 20px;
+                    font-weight: bold;
+                }
+                
+                &__menu{
+                    .menu--tap{
+                        padding-bottom: 20px;
+                        display: flex;
+                        position: relative;
+                        img{
+                            height: auto;
+                            width: auto;
+                        }
+                        ::after{
+                            position: absolute;
+                            content: " ";
+                            border: 1px solid #666666;
+                            left: 0;
+                            bottom: 0;
+                            width: 100%;
+                            margin-bottom: 10px;
+                        }
+                        &__text{
+                            margin-left: 10px;
+                            color: #666666;
+                        }
+
+                    }
+                }
+            }
+            .time{
+                &__title{
+                    background-color: red;
+                    color: #fff;
+                    padding: 15px;
+                    margin-bottom: 20px;
+                    font-size: 20px;
+                    font-weight: bold;
+                    position: relative;
+                    ::after{
+                        content: " ";
+                        position: absolute;
+                        border: 1px solid #000;
+                        left: 0;
+                        bottom: 0;
+                        width: 100%;
+                    }
+                }
+
+            }
+        }
+    }
+}
